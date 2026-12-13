@@ -1,0 +1,25 @@
+{
+  "side_um": 1000,
+  "mx_plan": [
+    {"tile": "T00", "tile_um": [0,75,400,285], "link_um": [75,105,50,40]},
+    {"tile": "T01", "tile_um": [400,75,400,285], "link_um": [475,105,50,40]},
+    {"tile": "T10", "tile_um": [0,360,400,290], "link_um": [75,390,50,40]},
+    {"tile": "T11", "tile_um": [400,360,400,290], "link_um": [475,390,50,40]}
+  ],
+  "silicon": {"thickness_um": 50, "capacity_J_m3K": 1750000, "resistivity_mK_W": 0.01},
+  "interface": {"thickness_um": 2, "capacity_J_m3K": 4000000, "resistivity_mK_W": 0.25},
+  "tiers": [
+    {"cell": "T1_COMPUTE", "blocks": [
+      {"name": "AI_ARRAY", "rect_um": [0,0,800,650], "watts": [0.018,0.25]},
+      {"name": "SIMT_LANES", "rect_um": [0,650,800,350], "watts": [0.007,0.10]},
+      {"name": "STOCHASTIC", "rect_um": [800,0,200,1000], "watts": [0.002,0.01]}]},
+    {"cell": "T2_CONTROL", "blocks": [
+      {"name": "CPU_CONTROL", "rect_um": [0,0,600,600], "watts": [0.006,0.03]},
+      {"name": "WARP_SCHED", "rect_um": [0,600,600,400], "watts": [0.004,0.02]},
+      {"name": "REGISTER_FILE", "rect_um": [600,0,400,1000], "watts": [0.005,0.03]}]},
+    {"cell": "T3_MEMORY_IO", "blocks": [
+      {"name": "SRAM", "rect_um": [0,0,650,1000], "watts": [0.008,0.065]},
+      {"name": "MTJ_BANK", "rect_um": [650,0,350,500], "watts": [0.002,0.01]},
+      {"name": "OPTICAL_IO", "rect_um": [650,500,350,500], "watts": [0.003,0.025]}]}
+  ]
+}

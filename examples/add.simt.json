@@ -1,0 +1,8 @@
+[
+  {"op":"GID","rd":1},
+  {"op":"LD","rd":2,"ra":1,"write_bar":0,"give_way":true},
+  {"op":"LD","rd":3,"ra":1,"imm":64,"write_bar":1,"give_way":true},
+  {"op":"ADD","rd":4,"ra":2,"rb":3,"wait":3},
+  {"op":"ST","ra":1,"rb":4,"imm":128},
+  {"op":"END"}
+]

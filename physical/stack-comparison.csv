@@ -1,0 +1,5 @@
+stack,footprint_mm2,assumed_active_W,sink_to_ambient_K_per_W,silicon_peak_K,silicon_peak_C
+double,1.6,0.54,10,307.07,33.92
+double,1.6,0.54,30,317.91,44.76
+triple,1.0,0.54,10,307.39,34.24
+triple,1.0,0.54,30,318.23,45.08

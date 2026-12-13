@@ -1,0 +1,7 @@
+read_verilog -sv rtl/hybrid_array.sv rtl/simt84.sv rtl/hybrid_core.sv
+# Baseline gate diagram and historical baseline area.
+chparam -set MX_ENABLE 0 hybrid_core
+synth -top hybrid_core
+check -assert
+stat
+write_verilog -noattr -noexpr build/hybrid84-gates.v

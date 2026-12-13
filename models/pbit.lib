@@ -1,0 +1,9 @@
+* Ensemble probability is represented by V(p) in [0,1].
+* delta = mu_eff * B + electrical bias energy (joules).
+.subckt pbit p params: tk=300 field=0 ebias=0 kb=1.380649e-23 moment=2e-18
+.param barrier={8*kb*300} delta={moment*field+ebias}
+.param up={1e9*exp(-(barrier-delta)/(kb*tk))}
+.param down={1e9*exp(-(barrier+delta)/(kb*tk))}
+Cprob p 0 1 IC=0
+Bflow 0 p I={up*(1-v(p))-down*v(p)}
+.ends pbit
